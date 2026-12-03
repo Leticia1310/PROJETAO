@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+htmlcov/
+.coverage
+.venv/
+venv/New-Item -Path ".gitignore" -ItemType File
+code .gitignore
